@@ -1,6 +1,7 @@
-37667341216910f730f6de36e27374e0 *DESCRIPTION
+f6d6a4574e532b8db9104205d519b854 *DESCRIPTION
 b43d7936cc87bf0b5546ed4e819288b7 *LICENSE
 8c780f69e640296e1f3a4cf061307da8 *NAMESPACE
+a3e74fefcb77a102f20b3ae23c5da946 *NEWS.md
 fefe017da1568a664a559e5838c826ff *R/buildHierarchyTree.R
 266b8a52cab15e5d382c3e6787cdf569 *R/hierarchyInput.R
 c213697e9d5eac0d86acec029657f694 *R/hierarchyValue.R
@@ -10,10 +11,11 @@ b8fad61def46434819a66e15f6e2d98e *R/shinyHierarchy-package.R
 65b91eca3ac7004d9805f04dface89ed *R/utils.R
 57c4535a97ed570e0843439e1357b41d *README.md
 d9dac4a4c5e31a5b5e6b772284b2e197 *inst/examples/app.R
-014b8a839593a6afbb1d411c8b109cdf *inst/www/hierarchy-binding.js
+f4936c85df5db114aebf3f3ab72c0e4d *inst/examples/update-app.R
+b07e68eb6dd12149f77e07eb55cf4400 *inst/www/hierarchy-binding.js
 a1fe7ad2264bbdcf1c0a970f94313683 *inst/www/hierarchy-model.js
 c5af18519b2d8cfb72c454d324be820b *inst/www/hierarchy.css
-c51f107b6018382ef9885d0a92329114 *inst/www/hierarchy.js
+44ab1534f78a8c570752318c6051a71e *inst/www/hierarchy.js
 184d3208396897d2b614d280a4400797 *man/buildHierarchyTree.Rd
 5318ab0447869108e53c8e2cc208d20e *man/hierarchyInput.Rd
 f843f61f3fce5497e69b2418b0fb8094 *man/hierarchyPath.Rd
